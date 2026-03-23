@@ -101,10 +101,10 @@ Where:
 
 ## 📂 Project Structure
 stock-price-monte-carlo/
-│── data.csv
-│── monte_carlo_simulator.ipynb
-│── requirements.txt
-│── README.md
+- │── data.csv
+- │── monte_carlo_simulator.ipynb
+- │── requirements.txt
+- │── README.md
 
 ---
 
@@ -114,7 +114,7 @@ stock-price-monte-carlo/
 pip install -r requirements.txt
 
 ### 2. Run the notebook
-jupyter notebook nifty_50_monte_carlo_simulator.ipynb
+jupyter notebook Monte Carlo Stock Price Simulation.ipynb
 
 ---
 
